@@ -6,11 +6,11 @@ I use these PRs as part of my GC build, and therefore intend to ensure they are 
 
 Feedback & suggestions, PRs are welcome.
 
-**Equipment Management Feature**
-see https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature
+### Equipment Management Feature
+* see https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature
 
-**Separate User and Core Data Processors in Drop Down List**
-see https://github.com/paulj49457/GoldenCheetah/wiki/Separate-User-and-Core-Data-Processors-in-Drop-Down-List
+### Separate User and Core Data Processors in Drop Down List
+* see https://github.com/paulj49457/GoldenCheetah/wiki/Separate-User-and-Core-Data-Processors-in-Drop-Down-List
 
 
 
