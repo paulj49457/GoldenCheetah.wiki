@@ -23,7 +23,7 @@ AthleteTab::close()
 	
 **src/Gui/MainWindow.cpp**	
 
-The following are not called or used:
+The following are not called or used, see https://github.com/GoldenCheetah/GoldenCheetah/pull/4635
 	
 ```
 void
@@ -103,7 +103,7 @@ As the view string attribute can be used directly as it is already defined for t
 
 **src/Gui/Views.h**
 
-Each view has a hw perspective attribute defined that is never used and has been deleted:
+Each view has a hw perspective attribute defined that is never used and has been deleted, see https://github.com/GoldenCheetah/GoldenCheetah/pull/4634
 
 `        Perspective *hw;`
 		
