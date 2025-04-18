@@ -2,7 +2,7 @@ While working on the Equipment Management Feature, I found the following which I
 
 **src/Gui/AthleteTab.cpp**
 The saveState() call casues any loaded perspectives to be saved twice when GC exits, once here and once the when the
-AbstractView's destructor is called.	
+AbstractView's destructor is called, in https://github.com/GoldenCheetah/GoldenCheetah/pull/4636	
 
 ```
 void
