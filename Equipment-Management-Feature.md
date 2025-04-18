@@ -1,10 +1,10 @@
 https://github.com/paulj49457/GoldenCheetah/tree/equipment_management_feature
 
-This PR has been updated (18th April 2025) to support multiple eqlink values in activities and tiles, also supports equipment tile cloning and tile movement between equipment pages, and metadata tile has quick set popup, see xxxx.
+This PR supports equipment management/maintenance, you maybe using GoldenCheetah to achieve optimal human performance but if your equipment is not maintained and reliable then it will all be wasted effort. This feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
 
+If you have used/merged any previous version of this feature please note:
 1. If you have an existing equipment-perspective.xml file, take a backup, then change all occurrences of chart id="51" to chart id="99"
 2. If you have previously created an EquipmentLink meta data item, this needs to change from a SHORTTEXT field to a TEXT field.
-3. To define multiple EquipmentLink values in an activity they need to be comma separated, so BIKE1, POWER-METER, please ensure the tags do not include any internal spaces, so "BIKE 1" will be replaced by  "BIKE1" by the input parsing.
 
 Any feedback or guidance on future development would be useful.
 
@@ -85,6 +85,8 @@ The Equipment Overview information is automatically saved to the equipment-persp
 The values and totals displayed in the Tiles are computed dynamically from those athletes who are open within GC, as athletes activities are only loaded by GC when an athlete is opened.
 
 The Equipment Overview supports metric and imperial units, modifying them in Tools->Options dialog will update the user entered values and recompute all other values and totals.
+
+To define multiple EquipmentLink values in an activity they need to be comma separated, so BIKE1, POWER-METER, please ensure the tags do not include any internal spaces, so "BIKE 1" will be replaced by  "BIKE1" by the input parsing.
 
 **Brief Design Information:**
 
