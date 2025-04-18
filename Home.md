@@ -1,8 +1,8 @@
 # Overview of GoldenCheetah PRs:
 
-The following page provides an overview of GoldenCheetah PRs which may be useful
+The following page provides an overview of GoldenCheetah PRs which may be useful, but the GC Maintainer(s) have decided not to merge.
 
-I intend to ensure these are maintained and rebased regularly with the main GoldenCheetah master branch.
+I use these PRs as part of my GC build, and therefore intend to ensure they are maintained and regularly rebased to align with the GoldenCheetah master branch.
 
 Feedback & suggestions, PRs are welcome.
 
