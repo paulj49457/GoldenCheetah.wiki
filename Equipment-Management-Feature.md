@@ -3,7 +3,9 @@ https://github.com/paulj49457/GoldenCheetah/tree/equipment_management_feature
 This PR supports equipment management/maintenance, you maybe using GoldenCheetah to achieve optimal human performance but if your equipment is not maintained and reliable then it will all be wasted effort. This feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
 
 If you have used/merged any previous version of this feature please note:
-1. If you have an existing equipment-perspective.xml file, take a backup, then change all occurrences of chart id="51" to chart id="99"
+1. If you have an existing equipment-perspective.xml file, take a backup, then change
+* The single instance of type="16" to type="128"
+* All occurrences of chart id="51" to chart id="99"
 2. If you have previously created an EquipmentLink meta data item, this needs to change from a SHORTTEXT field to a TEXT field.
 
 Any feedback or guidance on future development would be useful.
