@@ -33,6 +33,7 @@ Each Equipment Overview chart can contain one or more of the following tiles:
 
 - Equipment Item
 - Equipment Overview Summary
+- Equipment History
 - Equipment Notes
 
 ![image](https://github.com/user-attachments/assets/cdcdbc3d-cc57-4fc5-8153-06b833f63f47)
