@@ -45,17 +45,17 @@ Each Equipment Tile can be configured using the **Tile Settings** dialog:
 
 The **Tile Settings** dialog supports the following fields:
 
-**Name**: Short descriptive name of equipment item
-**Manual dst**: Any distance the equipment item has covered not captured by GC activities
-**Manual elev**: Any elevation climbed the equipment item has covered not captured by GC activities
-**EqLink History**:A list of equipment link values and the dates when they are active:
-- **EqLink Name**: The EqLink Name used within the activities Equipment Link metadata field
-- **Start Date**: The first use of the equipment item
-- **End Date**: Last use of the equipment item
+- **Name**: Short descriptive name of equipment item
+- **Manual dst**: Any distance the equipment item has covered not captured by GC activities
+- **Manual elev**: Any elevation climbed the equipment item has covered not captured by GC activities
+- **EqLink History**:A list of equipment link values and the dates when they are active:
+> - EqLink Name: The EqLink Name used within the activities Equipment Link metadata field
+> - Start Date: The first use of the equipment item
+> - End Date: Last use of the equipment item
 
-**Replacement dst**: Replacement distance for the equipment item (highlights yellow on the tile when distance exceeded), setting a zero value disables this feature.
-**Replacement elev**: Replacement elevation climbed for the equipment item (highlights yellow on the tile when height is exceeded), setting a zero value disables this feature.
-**Notes:** Information specific to the equipment item
+- **Replacement dst**: Replacement distance for the equipment item (highlights yellow on the tile when distance exceeded), setting a zero value disables this feature.
+- **Replacement elev**: Replacement elevation climbed for the equipment item (highlights yellow on the tile when height is exceeded), setting a zero value disables this feature.
+- **Notes:** Information specific to the equipment item
 
 The **Equipment Item Tiles** will display totals for all the activities with matching Equipment Link text and restricted to any Start Date/End Date range defined.
 
@@ -89,7 +89,11 @@ The values and totals displayed in the Tiles are computed dynamically from those
 
 The Equipment Overview supports metric and imperial units, modifying them in Tools->Options dialog will update the user entered values and recompute all other values and totals.
 
-To define multiple EquipmentLink values in an activity they need to be comma separated, so BIKE1, POWER-METER, please ensure the tags do not include any internal spaces, so "BIKE 1" will be replaced by  "BIKE1" by the input parsing.
+To define multiple EquipmentLink values in an activity, they must be comma separated, so for example BIKE1, POWER-METER.
+
+Tags cannot include any internal spaces, so "BIKE 1" will be replaced by "BIKE1" by the input parsing.
+
+Corner Case Note: If an equipment is used by two athletes in the same activity (tandem bike), and the activity is added for both athletes with the equipment specified, then this will result in the recorded mileage being doubled. This is easily fixed by adding the equipment to only one athlete.
 
 **Brief Design Information:**
 
@@ -99,7 +103,7 @@ To define multiple EquipmentLink values in an activity they need to be comma sep
 --The perspective selector in the MainWindows tool bar is hidden when the Equipment View is selected
 --The MainWindow's perspective management of athlete specific views is ignored when Equipment View is selected
 - An OverviewEquipmentWindow is derived from the existing OverviewWindow
-- The OverviewEquipmentWindowtiles (equipment, notes & summary) are derived from the ChartSpaceItem class.
-- The values within the tiles are recomputed upon page display or for individual tile updates by a new EquipCalculator class, this uses a thread implementation  similar to that found in the RideCache class.
+- The OverviewEquipmentWindow tiles (equipment, notes & summary) are derived from the ChartSpaceItem class.
+- The values within the tiles are recomputed upon page display or for individual tile updates by a new EquipCalculator class, this uses a thread implementation similar to that found in the RideCache class.
 - The equipment-perspective.xml file is shared between all athletes, and only holds information that cannot be derived/re-calculated, this simplifies keeping the displayed values correct. The file is loaded by the EquipView class and saved upon destruction, as per the other derived AbstractView classes.
 
