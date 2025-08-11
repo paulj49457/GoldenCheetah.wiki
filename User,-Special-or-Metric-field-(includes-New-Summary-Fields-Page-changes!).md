@@ -8,7 +8,7 @@ I have been looking at the Options->Fields page, and have created a PR to:
 
 2) The field type is now auto populated for Special & Metric fields, this ensures they are correct.
 
-3) The values field is now stretched given that interval expressions haven't been implemented.
+3) The values field is now stretched given that interval expressions hasn't been implemented.
 
 4) Note: this PR includes New Summary Fields Page changes as they both alter Diary/Summary fields flag.
 
