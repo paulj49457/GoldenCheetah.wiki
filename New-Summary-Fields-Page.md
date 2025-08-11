@@ -1,3 +1,7 @@
+Branch: https://github.com/paulj49457/GoldenCheetah/tree/shared-summary-field-page
+
+Code: https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-summary-field-page
+
 **Please backup your metadata.xml configuration file before evaluating this PR.**
 
 This PR moves the Summary column from the Options->Fields Page ( see https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields ) to a separate new page called **Summary Fields**, which allows:
