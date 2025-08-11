@@ -13,4 +13,4 @@ https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature
 https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page
 
 ### User, Special or Metric Field (note includes New Summary Fields Page changes)
-https://github.com/paulj49457/GoldenCheetah/wiki/User,-Special-or-Metric-field
+https://github.com/paulj49457/GoldenCheetah/wiki/User,-Special-or-Metric-field-(includes-New-Summary-Fields-Page-changes!)
