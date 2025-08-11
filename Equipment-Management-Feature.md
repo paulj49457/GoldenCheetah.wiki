@@ -1,4 +1,6 @@
-https://github.com/paulj49457/GoldenCheetah/tree/shared-equipment-management-feature
+**Branch** https://github.com/paulj49457/GoldenCheetah/tree/shared-equipment-management-feature
+
+**Code** https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-equipment-management-feature
 
 This PR supports equipment management/maintenance, you maybe using GoldenCheetah to achieve optimal human performance but if your equipment is not maintained and reliable then it will all be wasted effort. This feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
 
