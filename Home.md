@@ -9,8 +9,8 @@ Feedback & suggestions, PRs are welcome.
 **Equipment Management Feature**
 https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature
 
-### New Summary Fields Page
+**New Summary Fields Page
 https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page
 
-### User, Special or Metric Field (note includes New Summary Fields Page changes)
+**User, Special or Metric Field (note includes New Summary Fields Page changes)
 https://github.com/paulj49457/GoldenCheetah/wiki/User,-Special-or-Metric-field-(includes-New-Summary-Fields-Page-changes!)
