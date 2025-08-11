@@ -60,8 +60,4 @@ The configuration for the example above is:
 		</sumkeyword>
 	</summarykeywords>
 
-and within the Fields configuration the fielddiary xml element has been removed:
-
-If this PR is accepted/merged I will update the Wiki to reflect the new changes.
-
-As with all my PRs I'm happy to modify them as required.
+and within the Fields configuration the fielddiary xml element has been removed.
