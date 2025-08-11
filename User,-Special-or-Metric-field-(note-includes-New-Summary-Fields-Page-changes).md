@@ -10,6 +10,7 @@ I have been looking at the Options->Fields page, and have created a PR to:
 
 3) The values field is now stretched given that interval expressions haven't been implemented.
 
+4) Note: this PR includes New Summary Fields Page changes as they both alter Diary/Summary fields flag.
 
 Data Fields Wiki reference: https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields
 
