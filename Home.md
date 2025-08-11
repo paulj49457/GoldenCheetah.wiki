@@ -6,7 +6,7 @@ I use these PRs as part of my GC build, and therefore intend to ensure they are 
 
 Feedback & suggestions, PRs are welcome.
 
-### Equipment Management Feature
+**Equipment Management Feature**
 https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature
 
 ### New Summary Fields Page
