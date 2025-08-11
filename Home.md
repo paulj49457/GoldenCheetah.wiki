@@ -9,6 +9,7 @@ Feedback & suggestions, PRs are welcome.
 ### Equipment Management Feature
 * see https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature
 
-
+### New Summary Fields Page
+https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page
 
 
