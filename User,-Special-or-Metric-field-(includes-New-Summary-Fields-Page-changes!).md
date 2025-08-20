@@ -1,6 +1,6 @@
-**Branch**: https://github.com/paulj49457/GoldenCheetah/tree/shared-data-fields-table-improvements
+**Branch**: https://github.com/paulj49457/GoldenCheetah/tree/shared-data-fields-type-displayed-and-summary-fields
 
-**Code**: https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-data-fields-table-improvements
+**Code**: https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-data-fields-type-displayed-and-summary-fields
 
 I have been looking at the Options->Fields page, and have created a PR to:
 
