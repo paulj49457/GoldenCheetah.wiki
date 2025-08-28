@@ -9,4 +9,4 @@ Feedback & suggestions, PRs are welcome.
 
 [Equipment Management Feature](https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature)
 
-[New Summary Fields Page + display of Field Type (Metadata, Special or Metric)](https://github.com/paulj49457/GoldenCheetah/wiki/User,-Special-or-Metric-field-(includes-New-Summary-Fields-Page-changes!))
+[New Summary Fields Page + display of Field Type (Metadata, Special or Metric)](https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page---display-of-Field-Type-(Metadata,-Special-or-Metric)
