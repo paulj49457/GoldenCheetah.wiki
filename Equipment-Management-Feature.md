@@ -1,14 +1,16 @@
-**Branch** https://github.com/paulj49457/GoldenCheetah/tree/shared-equipment-management-feature
+**Branch** https://github.com/paulj49457/GoldenCheetah/tree/shared-xml-equipment-management-feature
 
-**Code** https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-equipment-management-feature
+**Code** https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-xml-equipment-management-feature
 
 This PR supports equipment management/maintenance, you maybe using GoldenCheetah to achieve optimal human performance but if your equipment is not maintained and reliable then it will all be wasted effort. This feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
 
-If you have used/merged any previous version of this feature please note:
-1. If you have an existing equipment-perspective.xml file, take a backup, then change
-* The single instance of type="16" to type="128"
-* All occurrences of chart id="51" to chart id="99"
-2. If you have previously created an EquipmentLink meta data item, this needs to change from a SHORTTEXT field to a TEXT field.
+If you have used/merged any previous version of this feature please note the following, these changes to prevent issues when new views or charts are added to GC:
+- Backup your existing equipment-perspective.xml file, then modify as follows:
+- Change the single instance of type="16" to type="128"
+- Change all occurrences of chart id="51" to chart id="99"
+- If you have previously created an EquipmentLink meta data item, this needs to change from a SHORTTEXT field to a TEXT field.
+
+The old format of the equipment-perspective.xml file will be automatically transferred to equipment-data.xml on first application run.
 
 Any feedback or guidance on future development would be useful.
 
@@ -49,29 +51,32 @@ The **Tile Settings** dialog supports the following fields:
 
 - **Name**: Short descriptive name of equipment item
 - **Manual dst**: Any distance the equipment item has covered not captured by GC activities
-- **Manual elev**: Any elevation climbed the equipment item has covered not captured by GC activities
+- **Manual elev**: Any elevation climbed the equipment item has covered not captured by GC activities (can be hidden in chart menu)
 - **EqLink History**:A list of equipment link values and the dates when they are active:
 > - EqLink Name: The EqLink Name used within the activities Equipment Link metadata field
 > - Start Date: The first use of the equipment item
 > - End Date: Last use of the equipment item
 
 - **Replacement dst**: Replacement distance for the equipment item (highlights yellow on the tile when distance exceeded), setting a zero value disables this feature.
-- **Replacement elev**: Replacement elevation climbed for the equipment item (highlights yellow on the tile when height is exceeded), setting a zero value disables this feature.
-- **Notes:** Information specific to the equipment item
+- **Replacement elev**: Replacement elevation climbed for the equipment item (highlights yellow on the tile when height is exceeded), setting a zero value disables this feature (can be hidden in chart menu).
+- **Notes:** Information specific to the equipment item  (can be hidden in chart menu).
 
 The **Equipment Item Tiles** will display totals for all the activities with matching Equipment Link text and restricted to any Start Date/End Date range defined.
 
 The Tiles main distance value will be displayed as follows:
 - Blue if today's date falls within the equipment's date range.
 - Greyed out if today's date falls outside the range defined by the End Date.
-- Yellow if the distance or elevation is over the user entered replacement value
-- Yellow if the date range is invalid.
+- Yellow if the replacement distance, elevation or date are over the user entered value
+- Yellow if the equipment use date range is invalid
+- Yellow if the equipment link is not an auto completer value
 
-The **Equipment Summary Tile** provides totals for all activities with matching Equipment Link text or if the Equipment Link field in the Tile is left empty then it provides a summary of all GoldenCheetah's activities for the open athletes.
+The **Equipment Summary Tile** provides totals for all activities matching the Equipment Link text or if the Equipment Link field in the Tile is left empty then it provides a summary of all GoldenCheetah's activities for the open athletes.
 
-The **Equipment Notes Tile** provides location to hold information about the equipment represented by the Equipment Link.
+The **Equipment History Tile** provides location to hold time ordered information about the chart's equipment.
 
-Tiles can be cloned or moved between equipment pages by right clicking and selecting the option from the popup menu, the example shows some test page names (Synapse-2014, Tarmac-2016, etc :
+The **Equipment Notes Tile** provides location to hold general information about the chart's equipment.
+
+Tiles can be cloned or moved between equipment pages by right clicking and selecting the option from the popup menu, the example shows some test page names (Synapse-2014, Tarmac-2016, etc) :
 
 ![Screenshot 2024-09-01 161731](https://github.com/user-attachments/assets/2f375216-6f7b-45bd-953c-206d19228ea0)
 
@@ -79,13 +84,13 @@ Also any equipment link metadata tile on an overview page now includes a right c
  
 ![Screenshot 2024-09-01 161936](https://github.com/user-attachments/assets/55bbb280-3f58-462d-8631-c87a17b265f7)
 
-The Equipment Overview pages can be exported as gcharts, so templates for bikes or other equipment can be created and then duplicated by importing them and modifying their page title to the required equipment link text.
+The Equipment Overview pages can be exported as gcharts, so templates for bikes or other equipment can be created and then duplicated by importing them. The tiles will need to be populated, as these are effectively new tiles.
 
 ![image](https://github.com/user-attachments/assets/0e6a7ced-4087-4d78-9dd3-6e673d0c846c)
 
 ![image](https://github.com/user-attachments/assets/56ca071f-448c-4e4e-8ec1-9d70a0a44dc8)
 
-The Equipment Overview information is automatically saved to the equipment-perspectives.xml file in the GC root directory (the one with the Athlete folders).
+The Equipment Overview information is automatically saved to the equipment-perspectives.xml & equipment-data files in the GC root directory (the one with the Athlete folders).
 
 The values and totals displayed in the Tiles are computed dynamically from those athletes who are open within GC, as athletes activities are only loaded by GC when an athlete is opened.
 
@@ -95,7 +100,7 @@ To define multiple EquipmentLink values in an activity, they must be comma separ
 
 Tags cannot include any internal spaces, so "BIKE 1" will be replaced by "BIKE1" by the input parsing.
 
-Corner Case Note: If an equipment is used by two athletes in the same activity (tandem bike), and the activity is added for both athletes with the equipment specified, then this will result in the recorded mileage being doubled. This is easily fixed by adding the equipment to only one athlete.
+Corner Case Note: If an equipment is used by two athletes in the same activity (tandem bike), and the activity is added for both athletes with the same equipment specified, then this will result in the recorded mileage being doubled. This is easily fixed by adding the equipment to only one athlete.
 
 **Brief Design Information:**
 
@@ -107,5 +112,7 @@ Corner Case Note: If an equipment is used by two athletes in the same activity (
 - An OverviewEquipmentWindow is derived from the existing OverviewWindow
 - The OverviewEquipmentWindow tiles (equipment, notes & summary) are derived from the ChartSpaceItem class.
 - The values within the tiles are recomputed upon page display or for individual tile updates by a new EquipCalculator class, this uses a thread implementation similar to that found in the RideCache class.
-- The equipment-perspective.xml file is shared between all athletes, and only holds information that cannot be derived/re-calculated, this simplifies keeping the displayed values correct. The file is loaded by the EquipView class and saved upon destruction, as per the other derived AbstractView classes.
+- The equipment-perspective.xml file & equipment-data.xml files are shared between all athletes.
+- The equipment-perspective.xml file only holds the tile's title and equipment reference (QUuid).
+- The equipment-data.xml file holds all tile information that cannot be derived/re-calculated, this simplifies keeping the displayed values correct. The file is loaded by the EquipView class and saved upon destruction, as per the other derived AbstractView classes.
 
