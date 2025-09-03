@@ -4,13 +4,14 @@
 
 This PR supports equipment management/maintenance, you maybe using GoldenCheetah to achieve optimal human performance but if your equipment is not maintained and reliable then it will all be wasted effort. This feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
 
-If you have used/merged any previous version of this feature please note the following, these changes to prevent issues when new views or charts are added to GC:
+If you have used/merged any previous version of this feature please note the following, (these changes prevent issues when new views or charts are added to GC):
 - Backup your existing equipment-perspective.xml file, then modify as follows:
 - Change the single instance of type="16" to type="128"
 - Change all occurrences of chart id="51" to chart id="99"
 - If you have previously created an EquipmentLink meta data item, this needs to change from a SHORTTEXT field to a TEXT field.
+- The old format of the equipment-perspective.xml file will be automatically transferred to equipment-data.xml on first application run.
 
-The old format of the equipment-perspective.xml file will be automatically transferred to equipment-data.xml on first application run.
+If you have not used this feature before, equipment-perspective.xml & equipment-date.xml files will be created on first application run in the GC root directory (the one with the Athlete folders).
 
 Any feedback or guidance on future development would be useful.
 
@@ -89,8 +90,6 @@ The Equipment Overview pages can be exported as gcharts, so templates for bikes 
 ![image](https://github.com/user-attachments/assets/0e6a7ced-4087-4d78-9dd3-6e673d0c846c)
 
 ![image](https://github.com/user-attachments/assets/56ca071f-448c-4e4e-8ec1-9d70a0a44dc8)
-
-The Equipment Overview information is automatically saved to the equipment-perspectives.xml & equipment-data files in the GC root directory (the one with the Athlete folders).
 
 The values and totals displayed in the Tiles are computed dynamically from those athletes who are open within GC, as athletes activities are only loaded by GC when an athlete is opened.
 
