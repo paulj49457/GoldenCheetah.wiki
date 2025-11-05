@@ -14,5 +14,5 @@ Feedback & suggestions, PRs are welcome.
 [Processor tab moved to Options](https://github.com/paulj49457/GoldenCheetah/tree/shared-options-processor-tab)
 This branch moves the Options->Data Fields->Processors & Automation to the Options->Processors, so the processors are more visible and accessible, given they are very powerful feature of GoldenCheetah 
 
-[Shared options pack](https://github.com/paulj49457/GoldenCheetah/tree/shared-application-options-pack)
+[Application options pack](https://github.com/paulj49457/GoldenCheetah/tree/shared-application-options-pack)
 This branch contains a new Options tab designated "Application", it contains options to delete GoldenCheetah temporary folder contents on exit, these changes are only applicable if you have a separate backup/storage location for your original activity files. 
