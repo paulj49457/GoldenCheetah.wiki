@@ -1,15 +1,4 @@
-**Branch** https://github.com/paulj49457/GoldenCheetah/tree/shared-xml-equipment-management-feature
-
-**Code** https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-xml-equipment-management-feature
-
-This PR supports equipment management/maintenance, you maybe using GoldenCheetah to achieve optimal human performance but if your equipment is not maintained and reliable then it will all be wasted effort. This feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
-
-If you have used/merged any previous version of this feature please note the following, (these changes prevent issues when new views or charts are added to GC):
-- Backup your existing equipment-perspective.xml file, then modify as follows:
-- Change the single instance of type="16" to type="128"
-- Change all occurrences of chart id="51" to chart id="99"
-- If you have previously created an EquipmentLink meta data item, this needs to change from a SHORTTEXT field to a TEXT field.
-- The old format of the equipment-perspective.xml file will be automatically transferred to equipment-data.xml on first application run.
+The equipment management/maintenance feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
 
 If you have not used this feature before, equipment-perspective.xml & equipment-date.xml files will be created on first application run in the GC root directory (the one with the Athlete folders).
 
@@ -26,7 +15,7 @@ Any feedback or guidance on future development would be useful.
 - Minimise the number of Metadata items added to GC activities
 
 **Description**
-This PR will create a new unpopulated “EquipmentLink” metadata item in all activities to provide a mechanism to link an activity to an equipment link item defined in the new page. The diagram below tries to illustrate the relationships between the equipment items:
+This feature will create a new unpopulated “EquipmentLink” metadata item in all activities to provide a mechanism to link an activity to an equipment link item defined in the new page. The diagram below tries to illustrate the relationships between the equipment items:
 
 ![Equipment Overview 2](https://github.com/user-attachments/assets/6f2694b4-aa23-4445-b6ee-6309b13fdaf6)
 
@@ -101,17 +90,4 @@ Tags cannot include any internal spaces, so "BIKE 1" will be replaced by "BIKE1"
 
 Corner Case Note: If an equipment is used by two athletes in the same activity (tandem bike), and the activity is added for both athletes with the same equipment specified, then this will result in the recorded mileage being doubled. This is easily fixed by adding the equipment to only one athlete.
 
-**Brief Design Information:**
-
-- A new equipment view class EquipView has been created derived from AbstractView.
-- In the MainWindow the Equipment View is a new view stack (value =2) .
-- The Equipment view has a single perspective that cannot be altered by the user.
---The perspective selector in the MainWindows tool bar is hidden when the Equipment View is selected
---The MainWindow's perspective management of athlete specific views is ignored when Equipment View is selected
-- An OverviewEquipmentWindow is derived from the existing OverviewWindow
-- The OverviewEquipmentWindow tiles (equipment, notes & summary) are derived from the ChartSpaceItem class.
-- The values within the tiles are recomputed upon page display or for individual tile updates by a new EquipCalculator class, this uses a thread implementation similar to that found in the RideCache class.
-- The equipment-perspective.xml file & equipment-data.xml files are shared between all athletes.
-- The equipment-perspective.xml file only holds the tile's title and equipment reference (QUuid).
-- The equipment-data.xml file holds all tile information that cannot be derived/re-calculated, this simplifies keeping the displayed values correct. The file is loaded by the EquipView class and saved upon destruction, as per the other derived AbstractView classes.
 
