@@ -1,14 +1,6 @@
-**Branch**: https://github.com/paulj49457/GoldenCheetah/tree/shared-data-fields-type-displayed-and-summary-fields
-
-**Code**: https://github.com/GoldenCheetah/GoldenCheetah/compare/master...paulj49457:GoldenCheetah:shared-data-fields-type-displayed-and-summary-fields
-
-**Please backup your metadata.xml configuration file before evaluating this PR.**
-
-Key changes:
-
 ## New Summary Fields Page
 
-This PR moves the Summary column from the Options->Fields Page ( see https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields ) to a separate new page called **Summary Fields**, which allows:
+This feature moves the Summary column from the Options->Fields Page ( see https://github.com/GoldenCheetah/GoldenCheetah/wiki/UG_Preferences_Data-Fields ) to a separate new page called **Summary Fields**, which allows:
 
 1. The summary text fields to be defined for each Sport or SubSport, allowing more relevant fields for each type of activity to be displayed, for example, average speed for bike activities and average pace for running.
 2. The display order within the summary field text can be controlled independently of the screen tab position in the Fields page.
