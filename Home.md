@@ -16,6 +16,6 @@ Additional features:
 
 [Summary Fields Page](https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page)
 
-[Display of Field Type, Metadata, Special or Metric](https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page-and-display-of-Field-Type-(Metadata,-Special-or-Metric))
+[Display of Field Type, Metadata, Special or Metric](https://github.com/paulj49457/GoldenCheetah/wiki/Display-of-Field-Type-(Metadata,-Special-or-Metric))
 
 [Application options pack](https://github.com/paulj49457/GoldenCheetah/wiki/Application-pack)
