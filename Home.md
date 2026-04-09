@@ -6,7 +6,7 @@ The following pages provides an overview of addition GoldenCheetah features avai
 
 **Code**: 
 
-** This version is data compatible with GC version xxxx, but always backup your data before evaluating this variant of GoldenCheetah.**
+** This version is data compatible with GC version 3.7, but always backup your data before evaluating this variant of GoldenCheetah.**
 
 Feedback & suggestions, PRs are welcome.
 
