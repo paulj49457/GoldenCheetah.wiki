@@ -14,6 +14,8 @@ Additional features:
 
 [Equipment Management Feature](https://github.com/paulj49457/GoldenCheetah/wiki/Equipment-Management-Feature)
 
-[New Summary Fields Page + display of Field Type (Metadata, Special or Metric)](https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page-and-display-of-Field-Type-(Metadata,-Special-or-Metric))
+[New Summary Fields Page](https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page)
+
+[display of Field Type (Metadata, Special or Metric)]https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page-and-display-of-Field-Type-(Metadata,-Special-or-Metric)
 
 [Application options pack](https://github.com/paulj49457/GoldenCheetah/wiki/Application-pack)
