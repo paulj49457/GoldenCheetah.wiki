@@ -1,0 +1,1 @@
+A new Options tab designated "Application", it contains options to delete GoldenCheetah temporary folder contents on exit, these changes are only applicable if you have a separate backup/storage location for your original activity files. **Backup your files before use, use this PR at your own risk.**
