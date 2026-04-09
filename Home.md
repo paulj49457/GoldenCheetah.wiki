@@ -11,8 +11,5 @@ Feedback & suggestions, PRs are welcome.
 
 [New Summary Fields Page + display of Field Type (Metadata, Special or Metric)](https://github.com/paulj49457/GoldenCheetah/wiki/New-Summary-Fields-Page-and-display-of-Field-Type-(Metadata,-Special-or-Metric))
 
-[Processor tab moved to Options](https://github.com/paulj49457/GoldenCheetah/tree/shared-options-processor-tab)
-This branch moves the Options->Data Fields->Processors & Automation to the Options->Processors, so the processors are more visible and accessible, given they are very powerful feature of GoldenCheetah 
-
 [Application options pack](https://github.com/paulj49457/GoldenCheetah/tree/shared-application-options-pack)
 This branch contains a new Options tab designated "Application", it contains options to delete GoldenCheetah temporary folder contents on exit, these changes are only applicable if you have a separate backup/storage location for your original activity files. **Backup your files before use, use this PR at your own risk.**
