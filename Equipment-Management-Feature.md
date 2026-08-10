@@ -30,7 +30,7 @@ Each Equipment Overview chart can contain one or more of the following tiles:
 - Equipment History
 - Equipment Notes
 
-![image](https://github.com/user-attachments/assets/cdcdbc3d-cc57-4fc5-8153-06b833f63f47)
+![image](https://github.com/user-attachments/assets/1de4ec25-83c6-43bb-97ad-a2d3f686fb62)
 
 
 Each Equipment Tile can be configured using the **Tile Settings** dialog:
