@@ -1,6 +1,6 @@
 The equipment management/maintenance feature supports multiple athletes and can be configured to track equipment at any level of granularity required, automatically recording equipment usage as activities are added to GC.
 
-If you have not used this feature before, equipment-perspective.xml & equipment-date.xml files will be created on first application run in the GC root directory (the one with the Athlete folders).
+If you have not used this feature before, equipment-perspective.xml & equipment-data.xml files will be created on first application run in the GC root directory (the one with the Athlete folders).
 
 Any feedback or guidance on future development would be useful.
 
